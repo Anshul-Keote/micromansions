@@ -1,0 +1,160 @@
+@import "tailwindcss";
+
+/* ============================================================
+   MICROMANSIONS™ — design system
+   Aesthetic: warm editorial luxury, golden-hour magazine.
+   ============================================================ */
+
+@theme {
+  /* warm neutrals */
+  --color-cream: #f7f1e4;
+  --color-cream-soft: #fbf6ea;
+  --color-sand: #ece0c8;
+  --color-sand-deep: #d8c6a2;
+
+  /* dark anchors */
+  --color-forest: #21402f;
+  --color-forest-deep: #15291f;
+  --color-charcoal: #221f19;
+
+  /* sunlight accents */
+  --color-orange: #ee6a2c;
+  --color-coral: #e64e6e;
+  --color-gold: #f2ad3c;
+  --color-ember: #c5421f;
+
+  /* text */
+  --color-ink: #2c271d;
+  --color-ink-soft: #5b5343;
+
+  --font-display: var(--font-hedvig);
+  --font-sans: var(--font-hanken);
+
+  --shadow-lift: 0 22px 50px -28px rgba(34, 31, 25, 0.45);
+  --shadow-card: 0 14px 38px -22px rgba(34, 31, 25, 0.38);
+
+  --ease-out-soft: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+* {
+  border-color: color-mix(in srgb, var(--color-ink) 12%, transparent);
+}
+
+html {
+  scroll-behavior: smooth;
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  background: var(--color-cream);
+  color: var(--color-ink);
+  font-family: var(--font-sans), system-ui, sans-serif;
+  font-size: 1.0625rem;
+  line-height: 1.65;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+::selection {
+  background: var(--color-orange);
+  color: var(--color-cream-soft);
+}
+
+h1, h2, h3, h4 {
+  font-family: var(--font-display), Georgia, serif;
+  font-weight: 400;
+  letter-spacing: -0.018em;
+  line-height: 1.04;
+}
+
+/* ---- type helpers ---- */
+.font-display { font-family: var(--font-display), Georgia, serif; }
+.eyebrow {
+  font-family: var(--font-sans), sans-serif;
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.26em;
+  text-transform: uppercase;
+}
+
+/* ---- accent + texture ---- */
+/* solid warm accent for emphasis words in headings */
+.text-sunset { color: var(--color-ember); }
+.bg-sunset {
+  background: linear-gradient(102deg, var(--color-ember), var(--color-orange) 48%, var(--color-coral));
+}
+
+/* paper grain — sits over warm sections for tactile depth */
+.grain::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  z-index: 1;
+  opacity: 0.5;
+  mix-blend-mode: multiply;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.82' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.42'/%3E%3C/svg%3E");
+}
+
+/* hairline rule used between editorial blocks */
+.rule {
+  height: 1px;
+  background: color-mix(in srgb, var(--color-ink) 16%, transparent);
+}
+
+/* ---- focus ---- */
+a:focus-visible, button:focus-visible, input:focus-visible,
+select:focus-visible, textarea:focus-visible {
+  outline: 2px solid var(--color-orange);
+  outline-offset: 3px;
+  border-radius: 3px;
+}
+
+/* ---- entrance animation: hero load reveal ---- */
+@keyframes rise {
+  from { opacity: 0; transform: translateY(26px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+.reveal {
+  opacity: 0;
+  animation: rise 0.9s var(--ease-out-soft) forwards;
+}
+
+/* ---- scroll reveal — pure CSS, visible by default, no JS ---- */
+@keyframes reveal-up {
+  from { opacity: 0; transform: translateY(30px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+.reveal-up { opacity: 1; }
+@supports (animation-timeline: view()) {
+  @media (prefers-reduced-motion: no-preference) {
+    .reveal-up {
+      animation: reveal-up linear both;
+      animation-timeline: view();
+      animation-range: entry 4% cover 24%;
+    }
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .reveal { animation: none; opacity: 1; }
+  html { scroll-behavior: auto; }
+}
+
+/* marquee for the trust strip */
+@keyframes drift {
+  from { transform: translateX(0); }
+  to   { transform: translateX(-50%); }
+}
+.drift { animation: drift 42s linear infinite; }
+.drift-wrap:hover .drift { animation-play-state: paused; }
+
+/* underline-grow link */
+.link-grow {
+  background-image: linear-gradient(var(--color-orange), var(--color-orange));
+  background-size: 0% 1.5px;
+  background-position: 0 100%;
+  background-repeat: no-repeat;
+  transition: background-size 0.4s var(--ease-out-soft);
+}
+.link-grow:hover { background-size: 100% 1.5px; }
