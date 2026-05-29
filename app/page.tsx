@@ -143,7 +143,7 @@ export default function HomePage() {
           <SectionHeading
             eyebrow="The A · B · C · D · M Range"
             title="Five ways to build."
-            intro="Every Micromansions home belongs to one of five types — from the iconic A-frame to the multi-module Signature Mansion. Pick a silhouette; we tailor the rest."
+            intro="Every Micromansions home belongs to one of five types — from the iconic Micro Mansion to the multi-module Farm Mansion. Pick a silhouette; we tailor the rest."
           />
         </Reveal>
         <div className="mt-10 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">

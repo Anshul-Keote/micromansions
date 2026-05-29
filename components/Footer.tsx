@@ -3,7 +3,7 @@ import { site } from "@/lib/site";
 import { houseTypes } from "@/lib/catalog";
 import { Logo } from "@/components/Logo";
 import { CrestSeal } from "@/components/CrestSeal";
-import { ArrowUpRight, Mail, WhatsApp } from "@/components/icons";
+import { ArrowUpRight, Mail, Phone, WhatsApp } from "@/components/icons";
 
 const company = [
   { label: "All Homes", href: "/homes" },
@@ -76,6 +76,13 @@ export function Footer() {
 
         <div className="flex flex-col gap-3">
           <p className="eyebrow mb-1 text-gold">Get in touch</p>
+          <a
+            href={site.contact.phoneHref}
+            className="flex items-center gap-2.5 text-sm text-cream/75 transition-colors hover:text-cream"
+          >
+            <Phone className="text-base text-gold" />
+            {site.contact.phoneDisplay}
+          </a>
           <a
             href={site.contact.emailHref}
             className="flex items-center gap-2.5 text-sm text-cream/75 transition-colors hover:text-cream"

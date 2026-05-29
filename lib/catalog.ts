@@ -5,11 +5,11 @@
    ============================================================ */
 
 export type TypeSlug =
-  | "a-frame"
-  | "barn-loft"
-  | "cottage"
-  | "studio-pod"
-  | "signature-mansion";
+  | "micro-mansion"
+  | "heritage-mansion"
+  | "studio-cottage"
+  | "micro-studio"
+  | "farm-mansion";
 
 export interface Model {
   id: string;
@@ -51,10 +51,10 @@ export interface HouseType {
 export const houseTypes: HouseType[] = [
   {
     letter: "A",
-    slug: "a-frame",
-    name: "The A-Frame",
+    slug: "micro-mansion",
+    name: "The Micro Mansion",
     tagline: "The icon. Steep-roofed, light-flooded, unmistakable.",
-    style: "Iconic triangular A-frame",
+    style: "Iconic triangular silhouette",
     bhkLabel: "Studio – 2 BHK",
     sizeRange: "411 – 1,640 sq ft",
     buildRange: "60 – 75 days",
@@ -68,17 +68,18 @@ export const houseTypes: HouseType[] = [
       "/img/aframe-forest-night.jpg",
     ],
     story:
-      "Nothing reads as a getaway quite like an A-frame. The steep pitched " +
-      "roof sheds snow and rain, frames a wall of glass at the gable, and " +
-      "lifts a sleeping loft into the rafters. Honey pinewood inside, dark " +
-      "shingles outside — a silhouette guests photograph before they unpack.",
+      "Nothing reads as a getaway quite like the Micro Mansion. Its steep " +
+      "pitched roof sheds snow and rain, frames a wall of glass at the gable, " +
+      "and lifts a sleeping loft into the rafters. Honey pinewood inside, " +
+      "dark shingles outside — a silhouette guests photograph before they " +
+      "unpack.",
   },
   {
     letter: "B",
-    slug: "barn-loft",
-    name: "The Barn Loft",
+    slug: "heritage-mansion",
+    name: "The Heritage Mansion",
     tagline: "Modern gable lines and double-height drama.",
-    style: "Modern barn / gable with mezzanine",
+    style: "Modern gable with mezzanine",
     bhkLabel: "2 BHK",
     sizeRange: "1,008 – 1,284 sq ft",
     buildRange: "60 – 75 days",
@@ -90,17 +91,18 @@ export const houseTypes: HouseType[] = [
       "/img/aframe-angular-dark.jpg",
     ],
     story:
-      "The Barn Loft trades the A-frame's slope for a generous gable — " +
-      "straight walls, full-height rooms, and a double-height living core " +
-      "with a mezzanine looking over it. It is the most house per square " +
-      "foot in the range, and the easiest to live in year-round.",
+      "The Heritage Mansion trades the Micro Mansion's steep slope for a " +
+      "generous gable — straight walls, full-height rooms, and a double-" +
+      "height living core with a mezzanine looking over it. It is the most " +
+      "house per square foot in the range, and the easiest to live in " +
+      "year-round.",
   },
   {
     letter: "C",
-    slug: "cottage",
-    name: "The Cottage",
-    tagline: "Cosy saltbox and cabana forms, close to the ground.",
-    style: "Saltbox & cabana, single / low-rise",
+    slug: "studio-cottage",
+    name: "The Studio Cottage",
+    tagline: "Cosy long-roofed forms, close to the ground.",
+    style: "Long-roof & front-deck pavilion, single / low-rise",
     bhkLabel: "1 BHK",
     sizeRange: "669 – 948 sq ft",
     buildRange: "45 – 60 days",
@@ -112,21 +114,22 @@ export const houseTypes: HouseType[] = [
       "/img/interior-living.jpg",
     ],
     story:
-      "Low, warm and grounded. The Cottage line takes the saltbox and " +
-      "cabana — a long sloping roof, a deep front deck, one comfortable " +
-      "bedroom — and makes it the fastest route to a finished, furnished " +
-      "home on your land. Cluster a few and you have a resort.",
+      "Low, warm and grounded. The Studio Cottage takes the long sloping " +
+      "roof and the front-deck pavilion form — one comfortable bedroom, a " +
+      "deep covered porch, no stairs — and makes it the fastest route to a " +
+      "finished, furnished home on your land. Cluster a few and you have a " +
+      "resort.",
   },
   {
     letter: "D",
-    slug: "studio-pod",
-    name: "The Studio Pod",
+    slug: "micro-studio",
+    name: "The Micro Studio",
     tagline: "Compact, modern, and ready in thirty days.",
-    style: "Flat / shed-roof studio + glamping pods",
+    style: "Flat / shed-roof studios and arched pods",
     bhkLabel: "Studio",
     sizeRange: "220 – 775 sq ft",
     buildRange: "30 – 60 days",
-    bestFor: ["Glamping pods", "Home offices", "Rental income units"],
+    bestFor: ["Boutique resort keys", "Home offices", "Rental income units"],
     hero: "/img/studio-shed-glass.jpg",
     gallery: [
       "/img/studio-forest-cube-a.jpg",
@@ -135,17 +138,17 @@ export const houseTypes: HouseType[] = [
       "/img/studio-forest-cube-b.jpg",
     ],
     story:
-      "The smallest footprint, the quickest turnaround. Studio Pods land " +
-      "fully furnished in as little as 30 days — modern boxes, lofted " +
-      "studios and arched glamping pods. The single best unit economics " +
-      "for an operator adding keys to a property.",
+      "The smallest footprint, the quickest turnaround. The Micro Studio " +
+      "lands fully furnished in as little as 30 days — modern lofted volumes " +
+      "and arched pods. The single best unit economics for an operator " +
+      "adding keys to a property.",
   },
   {
     letter: "M",
-    slug: "signature-mansion",
-    name: "The Signature Mansion",
+    slug: "farm-mansion",
+    name: "The Farm Mansion",
     tagline: "The large tier — multi-module, made to order.",
-    style: "Multi-module A-frame & gable estates",
+    style: "Multi-module estates",
     bhkLabel: "3 – 5 BHK",
     sizeRange: "2,247 – 5,600+ sq ft",
     buildRange: "75 – 110 days",
@@ -157,21 +160,21 @@ export const houseTypes: HouseType[] = [
       "/img/gen-mansion-5bhk.jpg",
     ],
     story:
-      "When the brief outgrows a single module, modules join. The " +
-      "Signature Mansion is the large tier — three real 3 BHK estates plus " +
-      "made-to-order 4 and 5 BHK designs. For homes at this scale we build " +
-      "alongside our parent brand, Farm Mansions™.",
+      "When the brief outgrows a single module, modules join. The Farm " +
+      "Mansion is the large tier — three real 3 BHK estates plus made-to-" +
+      "order 4 and 5 BHK designs. For homes at this scale, the line lives " +
+      "within our parent brand, Farm Mansions™.",
   },
 ];
 
 /* --------------------------------- models --------------------------------- */
 
 export const models: Model[] = [
-  /* ---- A : A-Frame ---- */
+  /* ---- A : Micro Mansion ---- */
   {
     id: "aframe-411",
-    name: "A-Frame 411",
-    typeSlug: "a-frame",
+    name: "Micro Mansion 411",
+    typeSlug: "micro-mansion",
     typeLetter: "A",
     bhk: "Studio",
     coveredSqft: 411,
@@ -186,8 +189,9 @@ export const models: Model[] = [
       "/img/interior-aframe-grid.jpg",
     ],
     blurb:
-      "The purest A-frame in the range and our most-booked Airbnb unit — a " +
-      "lofted bedroom over an open living core, wrapped in glass at the gable.",
+      "The purest Micro Mansion in the range and our most-booked Airbnb " +
+      "unit — a lofted bedroom over an open living core, wrapped in glass " +
+      "at the gable.",
     highlights: [
       "Lofted bedroom in the rafters",
       "Full-glass gable façade",
@@ -197,8 +201,8 @@ export const models: Model[] = [
   },
   {
     id: "aframe-918",
-    name: "A-Frame Cottage 918",
-    typeSlug: "a-frame",
+    name: "Micro Mansion 918",
+    typeSlug: "micro-mansion",
     typeLetter: "A",
     bhk: "1 BHK",
     coveredSqft: 918,
@@ -213,8 +217,9 @@ export const models: Model[] = [
       "/img/aframe-pool.jpg",
     ],
     blurb:
-      "A true one-bedroom A-frame: a private bedroom upstairs over a common " +
-      "living, dining and kitchen on the ground floor, decks on both levels.",
+      "A true one-bedroom Micro Mansion: a private bedroom upstairs over a " +
+      "common living, dining and kitchen on the ground floor, decks on both " +
+      "levels.",
     highlights: [
       "Bedroom on the first floor",
       "Open living / dining / kitchen below",
@@ -224,8 +229,8 @@ export const models: Model[] = [
   },
   {
     id: "aframe-1640",
-    name: "A-Frame Twin 1640",
-    typeSlug: "a-frame",
+    name: "Micro Mansion Twin 1640",
+    typeSlug: "micro-mansion",
     typeLetter: "A",
     bhk: "2 BHK",
     coveredSqft: 1453,
@@ -241,7 +246,8 @@ export const models: Model[] = [
     ],
     blurb:
       "Two en-suite bedrooms on the upper floor over a double-height living " +
-      "core — the A-frame scaled up for a family that wants room to breathe.",
+      "core — the Micro Mansion scaled up for a family that wants room to " +
+      "breathe.",
     highlights: [
       "2 bedrooms with attached bathrooms",
       "Double-height living core",
@@ -250,11 +256,11 @@ export const models: Model[] = [
     ],
   },
 
-  /* ---- B : Barn Loft ---- */
+  /* ---- B : Heritage Mansion ---- */
   {
     id: "alpine-1008",
-    name: "Alpine Villa 1008",
-    typeSlug: "barn-loft",
+    name: "Heritage Mansion 1008",
+    typeSlug: "heritage-mansion",
     typeLetter: "B",
     bhk: "2 BHK",
     coveredSqft: 888,
@@ -276,8 +282,8 @@ export const models: Model[] = [
   },
   {
     id: "barn-1284",
-    name: "Barn House 1284",
-    typeSlug: "barn-loft",
+    name: "Heritage Mansion 1284",
+    typeSlug: "heritage-mansion",
     typeLetter: "B",
     bhk: "2 BHK",
     coveredSqft: 1271,
@@ -288,8 +294,9 @@ export const models: Model[] = [
     plan: "/plans/plan-barn-1284.jpg",
     renders: ["/img/barn-gable-windows.jpg", "/img/aframe-angular-dark.jpg"],
     blurb:
-      "The signature barn — a double-height living, dining and kitchen with " +
-      "a bedroom on each floor and a mezzanine overlooking the core.",
+      "Our flagship Heritage Mansion — a double-height living, dining and " +
+      "kitchen with a bedroom on each floor and a mezzanine overlooking the " +
+      "core.",
     highlights: [
       "2 bedrooms, 2 bathrooms",
       "Double-height common living core",
@@ -298,11 +305,11 @@ export const models: Model[] = [
     ],
   },
 
-  /* ---- C : Cottage ---- */
+  /* ---- C : Studio Cottage ---- */
   {
     id: "saltbox-669",
-    name: "Saltbox Cottage 669",
-    typeSlug: "cottage",
+    name: "Studio Cottage 669",
+    typeSlug: "studio-cottage",
     typeLetter: "C",
     bhk: "1 BHK",
     coveredSqft: 507,
@@ -313,7 +320,7 @@ export const models: Model[] = [
     plan: "/plans/plan-saltbox-669.jpg",
     renders: ["/img/gen-cottage-saltbox.jpg", "/img/cottage-small-aframe.jpg"],
     blurb:
-      "Our fastest finished home — a saltbox cottage with a generous open-to-" +
+      "Our fastest finished home — a Studio Cottage with a generous open-to-" +
       "sky deck, one bedroom with an attached bath, ready in 45 days.",
     highlights: [
       "Ready in just 45 days",
@@ -324,8 +331,8 @@ export const models: Model[] = [
   },
   {
     id: "cabana-948",
-    name: "Cabana 948",
-    typeSlug: "cottage",
+    name: "Studio Cottage 948",
+    typeSlug: "studio-cottage",
     typeLetter: "C",
     bhk: "1 BHK",
     coveredSqft: 948,
@@ -336,8 +343,9 @@ export const models: Model[] = [
     plan: "/plans/plan-cabana-948.jpg",
     renders: ["/img/gen-cottage-cabana.jpg", "/img/interior-living.jpg"],
     blurb:
-      "A two-level cabana: the bedroom claims the upper floor while living, " +
-      "dining, kitchen, a powder room and store fill the ground level.",
+      "A two-level Studio Cottage: the bedroom claims the upper floor while " +
+      "living, dining, kitchen, a powder room and store fill the ground " +
+      "level.",
     highlights: [
       "Bedroom on the first floor",
       "Powder room + store on the ground floor",
@@ -346,11 +354,11 @@ export const models: Model[] = [
     ],
   },
 
-  /* ---- D : Studio Pod ---- */
+  /* ---- D : Micro Studio ---- */
   {
     id: "studio-775",
-    name: "Modern Studio 775",
-    typeSlug: "studio-pod",
+    name: "Micro Studio Grand 775",
+    typeSlug: "micro-studio",
     typeLetter: "D",
     bhk: "Studio",
     coveredSqft: 775,
@@ -365,8 +373,9 @@ export const models: Model[] = [
       "/img/interior-studio-grid.jpg",
     ],
     blurb:
-      "The premium studio — a long, low modern volume with a mezzanine " +
-      "bedroom, designed for serene, minimalist living close to nature.",
+      "The premium Micro Studio — a long, low modern volume with a " +
+      "mezzanine bedroom, designed for serene, minimalist living close to " +
+      "nature.",
     highlights: [
       "Mezzanine bedroom over the living core",
       "Floor-to-ceiling glazing",
@@ -376,8 +385,8 @@ export const models: Model[] = [
   },
   {
     id: "modroomxl-710",
-    name: "ModRoom XL 710",
-    typeSlug: "studio-pod",
+    name: "Micro Studio XL 710",
+    typeSlug: "micro-studio",
     typeLetter: "D",
     bhk: "Studio",
     coveredSqft: 620,
@@ -388,8 +397,8 @@ export const models: Model[] = [
     plan: "/plans/plan-modroomxl-710.jpg",
     renders: ["/img/studio-shed-glass.jpg"],
     blurb:
-      "The largest of the 30-day studios — a lofted living room and kitchen " +
-      "below, a full sleeping mezzanine above, a deck out front.",
+      "The largest of the 30-day Micro Studios — a lofted living room and " +
+      "kitchen below, a full sleeping mezzanine above, a deck out front.",
     highlights: [
       "Ready in 30 days",
       "Sleeping mezzanine over the living room",
@@ -399,8 +408,8 @@ export const models: Model[] = [
   },
   {
     id: "smarthouse-528",
-    name: "Smart House 528",
-    typeSlug: "studio-pod",
+    name: "Micro Studio 528",
+    typeSlug: "micro-studio",
     typeLetter: "D",
     bhk: "Studio",
     coveredSqft: 456,
@@ -411,8 +420,8 @@ export const models: Model[] = [
     plan: "/plans/plan-smarthouse-528.jpg",
     renders: ["/img/studio-forest-cube-b.jpg"],
     blurb:
-      "A compact double-height studio — open living, dining and kitchen on " +
-      "the ground floor with a sleeping loft tucked above.",
+      "A compact double-height Micro Studio — open living, dining and " +
+      "kitchen on the ground floor with a sleeping loft tucked above.",
     highlights: [
       "Ready in 30 days",
       "Sleeping loft above the living core",
@@ -422,8 +431,8 @@ export const models: Model[] = [
   },
   {
     id: "modroom-487",
-    name: "ModRoom Loft 487",
-    typeSlug: "studio-pod",
+    name: "Micro Studio Loft 487",
+    typeSlug: "micro-studio",
     typeLetter: "D",
     bhk: "Studio",
     coveredSqft: 415,
@@ -434,8 +443,8 @@ export const models: Model[] = [
     plan: "/plans/plan-modroom-487.jpg",
     renders: ["/img/studio-forest-cube-a.jpg"],
     blurb:
-      "An efficient lofted studio — living, dining, kitchen and bathroom on " +
-      "the ground floor, a sleeping area lifted into the loft.",
+      "An efficient lofted Micro Studio — living, dining, kitchen and " +
+      "bathroom on the ground floor, a sleeping area lifted into the loft.",
     highlights: [
       "Ready in 30 days",
       "Sleeping area in the loft",
@@ -445,8 +454,8 @@ export const models: Model[] = [
   },
   {
     id: "pod-288",
-    name: "Glamping Pod 288",
-    typeSlug: "studio-pod",
+    name: "Micro Pod 288",
+    typeSlug: "micro-studio",
     typeLetter: "D",
     bhk: "Studio",
     coveredSqft: 200,
@@ -457,7 +466,7 @@ export const models: Model[] = [
     plan: "/plans/plan-pod-288.jpg",
     renders: ["/img/pod-glamping-cluster.jpg"],
     blurb:
-      "A boutique glamping pod — a single elegant room with an attached " +
+      "A boutique Micro Pod — a single elegant room with an attached " +
       "bathroom and a deep deck for the view. Resort-ready out of the box.",
     highlights: [
       "Ready in 30 days",
@@ -468,8 +477,8 @@ export const models: Model[] = [
   },
   {
     id: "pod-220",
-    name: "Arc Pod 220",
-    typeSlug: "studio-pod",
+    name: "Micro Pod Arc 220",
+    typeSlug: "micro-studio",
     typeLetter: "D",
     bhk: "Studio",
     coveredSqft: 180,
@@ -480,7 +489,7 @@ export const models: Model[] = [
     plan: "/plans/plan-pod-220.jpg",
     renders: ["/img/pod-arched-cluster.jpg"],
     blurb:
-      "The arched glamping pod — a curved silhouette guests fall for, with a " +
+      "Our arched Micro Pod — a curved silhouette guests fall for, with a " +
       "plush room, a mini bar and an attached bathroom.",
     highlights: [
       "Ready in 30 days",
@@ -491,8 +500,8 @@ export const models: Model[] = [
   },
   {
     id: "modroom-220",
-    name: "A-Frame Pod 220",
-    typeSlug: "studio-pod",
+    name: "Micro Pod Cabin 220",
+    typeSlug: "micro-studio",
     typeLetter: "D",
     bhk: "Studio",
     coveredSqft: 180,
@@ -503,21 +512,22 @@ export const models: Model[] = [
     plan: "/plans/plan-modroom-220.jpg",
     renders: ["/img/cottage-small-aframe.jpg"],
     blurb:
-      "A pocket-sized A-frame pod — one room, an attached bathroom, a small " +
-      "deck. The simplest way to add a key to a property.",
+      "A pocket-sized Micro Pod with the iconic Mansion silhouette — one " +
+      "room, an attached bathroom, a small deck. The simplest way to add a " +
+      "key to a property.",
     highlights: [
       "Ready in 30 days",
       "Single room + attached bathroom",
-      "Compact A-frame silhouette",
+      "Compact pitched silhouette",
       "Ships and installs fast",
     ],
   },
 
-  /* ---- M : Signature Mansion ---- */
+  /* ---- M : Farm Mansion ---- */
   {
     id: "aframedouble-3360",
-    name: "A-Frame Grand 3360",
-    typeSlug: "signature-mansion",
+    name: "Farm Mansion 3360",
+    typeSlug: "farm-mansion",
     typeLetter: "M",
     bhk: "3 BHK",
     coveredSqft: 2640,
@@ -528,19 +538,19 @@ export const models: Model[] = [
     plan: "/plans/plan-aframedouble-3360.jpg",
     renders: ["/img/mansion-firepit-luxury.jpg", "/img/mansion-aerial.jpg"],
     blurb:
-      "Our flagship — twin A-frame volumes joined into a three-bedroom " +
+      "Our flagship Farm Mansion — twin volumes joined into a three-bedroom " +
       "estate with vast covered decks. The largest home we build as stock.",
     highlights: [
       "3 bedrooms with attached baths",
-      "Twin double-height A-frame volumes",
+      "Twin double-height volumes",
       "720 sq ft of covered deck",
       "Cement-fibre siding + shingle roof",
     ],
   },
   {
     id: "villa-2629",
-    name: "Hillcrest Villa 2629",
-    typeSlug: "signature-mansion",
+    name: "Farm Mansion 2629",
+    typeSlug: "farm-mansion",
     typeLetter: "M",
     bhk: "3 BHK",
     coveredSqft: 2427,
@@ -551,7 +561,7 @@ export const models: Model[] = [
     plan: "/plans/plan-villa-2629.jpg",
     renders: ["/img/mansion-aerial.jpg"],
     blurb:
-      "A two-storey gable villa for a growing family — three bedrooms, a " +
+      "A two-storey Farm Mansion for a growing family — three bedrooms, a " +
       "wide living room, a full kitchen and decks on both levels.",
     highlights: [
       "3 bedrooms across two floors",
@@ -562,8 +572,8 @@ export const models: Model[] = [
   },
   {
     id: "aframe-2247",
-    name: "A-Frame Estate 2247",
-    typeSlug: "signature-mansion",
+    name: "Farm Mansion 2247",
+    typeSlug: "farm-mansion",
     typeLetter: "M",
     bhk: "3 BHK",
     coveredSqft: 2023,
@@ -574,8 +584,8 @@ export const models: Model[] = [
     plan: "/plans/plan-aframe-2247.jpg",
     renders: ["/img/aframe-pool.jpg", "/img/aframe-modern-balcony.jpg"],
     blurb:
-      "A three-bedroom A-frame estate — all bedrooms en-suite, wrapped in " +
-      "covered decks, over a double-height living and dining core.",
+      "A three-bedroom Farm Mansion estate — all bedrooms en-suite, wrapped " +
+      "in covered decks, over a double-height living and dining core.",
     highlights: [
       "3 en-suite bedrooms",
       "Double-height living + dining",
@@ -585,8 +595,8 @@ export const models: Model[] = [
   },
   {
     id: "mansion-4bhk",
-    name: "Signature Mansion 4 BHK",
-    typeSlug: "signature-mansion",
+    name: "Farm Mansion 4 BHK",
+    typeSlug: "farm-mansion",
     typeLetter: "M",
     bhk: "4 BHK",
     coveredSqft: 0,
@@ -599,8 +609,8 @@ export const models: Model[] = [
     plan: null,
     renders: ["/img/gen-mansion-4bhk.jpg"],
     blurb:
-      "A made-to-order concept — two gabled A-frame volumes joined by a " +
-      "glass link, around 4,200 sq ft, four bedrooms, an infinity pool.",
+      "A made-to-order Farm Mansion concept — two gabled volumes joined by " +
+      "a glass link, around 4,200 sq ft, four bedrooms, an infinity pool.",
     highlights: [
       "4 bedrooms, made to order",
       "Two volumes joined by a glass link",
@@ -610,8 +620,8 @@ export const models: Model[] = [
   },
   {
     id: "mansion-5bhk",
-    name: "Signature Mansion 5 BHK",
-    typeSlug: "signature-mansion",
+    name: "Farm Mansion 5 BHK",
+    typeSlug: "farm-mansion",
     typeLetter: "M",
     bhk: "5 BHK",
     coveredSqft: 0,
@@ -624,8 +634,9 @@ export const models: Model[] = [
     plan: null,
     renders: ["/img/gen-mansion-5bhk.jpg"],
     blurb:
-      "Our grandest concept — three stepped volumes following a slope, " +
-      "around 5,600 sq ft, five bedrooms, multi-level decks and a pool.",
+      "Our grandest Farm Mansion concept — three stepped volumes following " +
+      "a slope, around 5,600 sq ft, five bedrooms, multi-level decks and a " +
+      "pool.",
     highlights: [
       "5 bedrooms, made to order",
       "Three volumes stepping down a slope",

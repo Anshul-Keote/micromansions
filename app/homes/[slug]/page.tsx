@@ -38,7 +38,7 @@ export default async function TypePage({
   if (!type) notFound();
 
   const models = modelsForType(type.slug);
-  const isMansion = type.slug === "signature-mansion";
+  const isMansion = type.slug === "farm-mansion";
 
   return (
     <>

@@ -22,9 +22,9 @@ export const site = {
   },
 
   contact: {
-    // TODO: international phone number to be added by the client.
-    // WhatsApp routes to the team line until then — update in one place here.
-    whatsapp: "https://wa.me/916377345089",
+    phoneDisplay: "+91 73037 62333",
+    phoneHref: "tel:+917303762333",
+    whatsapp: "https://wa.me/917303762333",
     email: "Wealth@FarmMansions.in",
     emailHref: "mailto:Wealth@FarmMansions.in",
     factory: "Naugaon, Rajasthan, India",

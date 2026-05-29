@@ -6,7 +6,7 @@ import { usePathname } from "next/navigation";
 import { site } from "@/lib/site";
 import { Logo } from "@/components/Logo";
 import { QuoteButton } from "@/components/QuoteButton";
-import { Close, WhatsApp } from "@/components/icons";
+import { Close, Phone } from "@/components/icons";
 import { cn } from "@/lib/cn";
 
 export function Header() {
@@ -50,13 +50,11 @@ export function Header() {
 
         <div className="flex items-center gap-3">
           <a
-            href={site.contact.whatsapp}
-            target="_blank"
-            rel="noopener noreferrer"
+            href={site.contact.phoneHref}
             className="hidden items-center gap-1.5 text-sm font-medium text-ink-soft transition-colors hover:text-ink xl:flex"
           >
-            <WhatsApp className="text-base text-[#1f8a4c]" />
-            WhatsApp us
+            <Phone className="text-base text-orange" />
+            {site.contact.phoneDisplay}
           </a>
           <div className="hidden sm:block">
             <QuoteButton className="px-5 py-2.5">Get a Quote</QuoteButton>
@@ -98,14 +96,12 @@ export function Header() {
                 Get a Quote
               </QuoteButton>
               <a
-                href={site.contact.whatsapp}
-                target="_blank"
-                rel="noopener noreferrer"
+                href={site.contact.phoneHref}
                 onClick={() => setMenu(false)}
                 className="flex items-center justify-center gap-2 text-sm font-medium text-ink-soft"
               >
-                <WhatsApp className="text-base text-[#1f8a4c]" />
-                WhatsApp us
+                <Phone className="text-base text-orange" />
+                {site.contact.phoneDisplay}
               </a>
             </div>
           </nav>

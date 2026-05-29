@@ -11,7 +11,7 @@ import { cn } from "@/lib/cn";
 export const metadata: Metadata = {
   title: "The Homes — A · B · C · D · M",
   description:
-    "Five types of Make-in-India prefab home — A-Frames, Barn Lofts, Cottages, Studio Pods and Signature Mansions. Nineteen models, studio to 5 BHK.",
+    "Five lines of Make-in-India prefab home — Micro Mansions, Heritage Mansions, Studio Cottages, Micro Studios and Farm Mansions. Nineteen models, studio to 5 BHK.",
 };
 
 export default function HomesPage() {

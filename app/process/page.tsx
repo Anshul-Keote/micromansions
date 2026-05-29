@@ -134,10 +134,10 @@ export default function ProcessPage() {
         <Reveal delay={0.1}>
           <div className="mt-9 space-y-4">
             {[
-              ["Studio Pods", 30, "30 days"],
-              ["Cottages", 50, "45 – 60 days"],
-              ["A-Frames & Barn Lofts", 70, "60 – 75 days"],
-              ["Signature Mansions", 100, "75 – 110 days"],
+              ["Micro Studios", 30, "30 days"],
+              ["Studio Cottages", 50, "45 – 60 days"],
+              ["Micro Mansions & Heritage Mansions", 70, "60 – 75 days"],
+              ["Farm Mansions", 100, "75 – 110 days"],
             ].map(([label, pct, range]) => (
               <div key={label as string}>
                 <div className="mb-1.5 flex items-baseline justify-between text-sm">

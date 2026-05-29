@@ -3,7 +3,7 @@ import { PageHeader } from "@/components/PageHeader";
 import { QuoteForm } from "@/components/QuoteForm";
 import { Reveal } from "@/components/Reveal";
 import { site } from "@/lib/site";
-import { Mail, WhatsApp, ArrowUpRight, Clock } from "@/components/icons";
+import { Phone, Mail, WhatsApp, ArrowUpRight, Clock } from "@/components/icons";
 
 export const metadata: Metadata = {
   title: "Get a Quote",
@@ -12,6 +12,12 @@ export const metadata: Metadata = {
 };
 
 const channels = [
+  {
+    icon: <Phone />,
+    label: "Call us",
+    value: site.contact.phoneDisplay,
+    href: site.contact.phoneHref,
+  },
   {
     icon: <WhatsApp />,
     label: "WhatsApp",
