@@ -18,9 +18,6 @@ export function TypeCard({ type }: { type: HouseType }) {
           className="object-cover transition-transform duration-[1.4s] ease-[cubic-bezier(0.22,1,0.36,1)] group-hover:scale-[1.07]"
         />
         <div className="absolute inset-0 bg-gradient-to-t from-charcoal/65 via-charcoal/5 to-transparent" />
-        <span className="absolute right-4 top-3 select-none font-display text-[5.5rem] leading-none text-cream-soft/90 drop-shadow-[0_2px_10px_rgba(0,0,0,0.4)]">
-          {type.letter}
-        </span>
         <div className="absolute inset-x-4 bottom-3.5 flex items-end justify-between gap-3">
           <h3 className="font-display text-2xl text-cream-soft">{type.name}</h3>
           <span className="rounded-full bg-cream-soft/95 px-2.5 py-1 text-[0.66rem] font-semibold uppercase tracking-wide text-ink">

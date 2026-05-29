@@ -47,9 +47,6 @@ export default function HomesPage() {
                     sizes="(max-width: 1024px) 100vw, 50vw"
                     className="object-cover"
                   />
-                  <span className="absolute left-5 top-3 select-none font-display text-[7rem] leading-none text-cream-soft/85 drop-shadow-[0_3px_14px_rgba(0,0,0,0.45)]">
-                    {t.letter}
-                  </span>
                 </div>
 
                 <div className={cn(flip && "lg:order-1")}>
